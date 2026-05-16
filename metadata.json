@@ -1,0 +1,11 @@
+{
+  "name": "SocraticStudy",
+  "description": "A guided learning workflow that uses AI to tutor students through assignments rather than just providing answers.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Tutoring",
+    "Assignment Workflow"
+  ]
+}
